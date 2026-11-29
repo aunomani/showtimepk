@@ -203,18 +203,7 @@
     "movie": "Focker In-Law",
     "format": "2D",
     "date": "29-Nov-2026",
-    "time": "01:00 PM",
-    "screen": "SCREEN4",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Focker In-Law",
-    "format": "2D",
-    "date": "29-Nov-2026",
-    "time": "12:30 PM",
+    "time": "02:15 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
     "source": "cinepax"
@@ -233,11 +222,11 @@
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
-    "movie": "Paper Tiger",
+    "movie": "Godzilla Minus Zero (Subtitles)",
     "format": "2D",
     "date": "29-Nov-2026",
-    "time": "03:30 PM",
-    "screen": "SCREEN2",
+    "time": "10:45 PM",
+    "screen": "SCREEN3",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -247,8 +236,8 @@
     "movie": "Paper Tiger",
     "format": "2D",
     "date": "29-Nov-2026",
-    "time": "12:45 PM",
-    "screen": "SCREEN 1- SILVER",
+    "time": "03:30 PM",
+    "screen": "SCREEN2",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -292,17 +281,6 @@
     "format": "2D",
     "date": "29-Nov-2026",
     "time": "07:45 PM",
-    "screen": "SCREEN3",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "29-Nov-2026",
-    "time": "10:45 PM",
     "screen": "SCREEN3",
     "city": "RWP/ISB",
     "source": "cinepax"
@@ -391,17 +369,6 @@
     "format": "2D",
     "date": "29-Nov-2026",
     "time": "07:00 PM",
-    "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Godzilla Minus Zero (Subtitles)",
-    "format": "2D",
-    "date": "29-Nov-2026",
-    "time": "01:00 PM",
     "screen": "PLATINUM",
     "city": "Karachi",
     "source": "cinepax"
@@ -596,33 +563,11 @@
   {
     "cinema": "Cinepax",
     "location": "Packages Mall Lahore",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "29-Nov-2026",
-    "time": "01:15 PM",
-    "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
     "movie": "Hexed (Urdu Dubbed)",
     "format": "3D",
     "date": "29-Nov-2026",
     "time": "03:00 PM",
     "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Paper Tiger",
-    "format": "2D",
-    "date": "29-Nov-2026",
-    "time": "01:00 PM",
-    "screen": "Platinum 2",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -2356,6 +2301,17 @@
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "08:45 PM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
     "movie": "Carry On Jatta 4",
     "format": "2D",
     "date": "30-Nov-2026",
@@ -2372,6 +2328,39 @@
     "date": "30-Nov-2026",
     "time": "10:45 PM",
     "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Carry On Jatta 4",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "01:00 PM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Carry On Jatta 4",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "08:00 PM",
+    "screen": "SCREEN 1- SILVER",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Focker In-Law",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "04:00 PM",
+    "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -2411,11 +2400,44 @@
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "06:15 PM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
     "movie": "The Hunger Games: Sunrise On The Reaping",
     "format": "2D",
     "date": "30-Nov-2026",
     "time": "02:00 PM",
     "screen": "SCREEN3",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "02:00 PM",
+    "screen": "SCREEN 1- SILVER",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "05:00 PM",
+    "screen": "SCREEN 1- SILVER",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -2582,6 +2604,28 @@
     "time": "08:45 PM",
     "screen": "PLATINUM",
     "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Hexed",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "01:15 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Paper Tiger",
+    "format": "2D",
+    "date": "30-Nov-2026",
+    "time": "01:00 PM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
     "source": "cinepax"
   },
   {
@@ -3577,6 +3621,17 @@
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
+    "movie": "Focker In-Law",
+    "format": "2D",
+    "date": "01-Dec-2026",
+    "time": "12:30 PM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
     "movie": "Godzilla Minus Zero (Subtitles)",
     "format": "2D",
     "date": "01-Dec-2026",
@@ -3588,22 +3643,22 @@
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "movie": "Paper Tiger",
     "format": "2D",
     "date": "01-Dec-2026",
-    "time": "11:00 PM",
-    "screen": "SCREEN3",
+    "time": "12:45 PM",
+    "screen": "SCREEN 1- SILVER",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
   {
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
-    "movie": "Victorian Psycho",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
     "format": "2D",
     "date": "01-Dec-2026",
-    "time": "05:30 PM",
-    "screen": "SCREEN2",
+    "time": "11:00 PM",
+    "screen": "SCREEN3",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
