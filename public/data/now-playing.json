@@ -1,4 +1,12 @@
 {
+  "AAG LAGAY BASTI MEIN": {
+    "title": "Aag Lagay Basti Mein",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2s4YHDSl8Qp4iImSNMKdQ9u87EF.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Y5Q8z66aV9U",
+    "trailerId": "Y5Q8z66aV9U",
+    "description": "Barkat is an honest, hard-working man struggling to make ends meet alongside his wife, Almaas, who has grown tired of their modest life. Working as cleaners, the couple decides to turn to petty crime in hopes of improving their financial situation. What begins as small, calculated risks soon spirals into something far bigger, drawing the couple into the world of seasoned criminals. As guns, chases, and escalating chaos enter their lives, Barkat and Almaas find their domestic relationship increasingly entangled with crime and danger. Blending dark comedy with crime drama, the story explores ambition, greed, and the unintended consequences of trying to take shortcuts to a better life",
+    "releaseDate": "2026-03-20"
+  },
   "BABIL'IN LANETI": {
     "title": "Babil'in Laneti",
     "posterUrl": "https://image.tmdb.org/t/p/w500/lmgChSkRJuj3oJEEhNlWrf7qrBu.jpg",
@@ -77,6 +85,14 @@
     "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "releaseDate": "2026-11-25"
   },
+  "INHERIT": {
+    "title": "Inherit",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nM0pESYpH0xGOBcCTzt5pXtZ4CB.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Iho_Pe9VqkM",
+    "trailerId": "Iho_Pe9VqkM",
+    "description": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+    "releaseDate": "2026-11-19"
+  },
   "JANJ ABBEY DI": {
     "title": "Janj Abbey Di",
     "posterUrl": "",
@@ -107,6 +123,14 @@
     "description": "Sanjog explores how destiny brings people together through unexpected circumstances, emotional bonds, and difficult choices. As love and relationships are tested, the characters must navigate life's twists and turns.",
     "releaseDate": "2026-11-27"
   },
+  "SPIDER-MAN: BRAND NEW DAY": {
+    "title": "Spider-Man: Brand New Day",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+    "trailerId": "P3uI5sLosKU",
+    "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+    "releaseDate": "2026-07-29"
+  },
   "THE CAT IN THE HAT": {
     "title": "The Cat In The Hat",
     "posterUrl": "https://image.tmdb.org/t/p/w500/tYH4rQZlHtuFSeDS0bsV17khvJC.jpg",
@@ -123,6 +147,14 @@
     "description": "Return to the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "releaseDate": "2026-11-18"
   },
+  "THE SURRENDER": {
+    "title": "The Surrender",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=ypLKyzBPPTg",
+    "trailerId": "ypLKyzBPPTg",
+    "description": "A fraught mother-daughter relationship is put to a terrifying test when the family patriarch dies, and the grieving mother hires a mysterious stranger to bring her husband back from the dead.",
+    "releaseDate": "2025-11-06"
+  },
   "VICTORIAN PSYCHO": {
     "title": "Victorian Psycho",
     "posterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
@@ -130,6 +162,14 @@
     "trailerId": "sDiFol_2j2I",
     "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
     "releaseDate": "2026-11-11"
+  },
+  "VIOLENT NIGHT 2": {
+    "title": "Violent Night 2",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+    "trailerId": "FmM2giDwLAE",
+    "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "releaseDate": "2026-12-02"
   },
   "WILDWOOD": {
     "title": "Wildwood",

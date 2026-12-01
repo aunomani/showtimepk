@@ -1136,7 +1136,7 @@
     "meta": null
   },
   "godzillaminuszerojapanese": {
-    "fetchedAt": "2026-11-28T15:59:10.133Z",
+    "fetchedAt": "2026-12-01T03:36:36.776Z",
     "meta": null
   },
   "babilinlaneti": {
@@ -1206,7 +1206,51 @@
     }
   },
   "janjabbeydi": {
-    "fetchedAt": "2026-11-29T00:15:15.570Z",
+    "fetchedAt": "2026-12-01T03:36:37.408Z",
     "meta": null
+  },
+  "aaglagaybastimein": {
+    "fetchedAt": "2026-12-01T03:36:36.379Z",
+    "meta": {
+      "title": "Aag Lagay Basti Mein",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2s4YHDSl8Qp4iImSNMKdQ9u87EF.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Y5Q8z66aV9U",
+      "trailerId": "Y5Q8z66aV9U",
+      "description": "Barkat is an honest, hard-working man struggling to make ends meet alongside his wife, Almaas, who has grown tired of their modest life. Working as cleaners, the couple decides to turn to petty crime in hopes of improving their financial situation. What begins as small, calculated risks soon spirals into something far bigger, drawing the couple into the world of seasoned criminals. As guns, chases, and escalating chaos enter their lives, Barkat and Almaas find their domestic relationship increasingly entangled with crime and danger. Blending dark comedy with crime drama, the story explores ambition, greed, and the unintended consequences of trying to take shortcuts to a better life",
+      "releaseDate": "2026-03-20"
+    }
+  },
+  "inherit": {
+    "fetchedAt": "2026-12-01T03:36:37.080Z",
+    "meta": {
+      "title": "Inherit",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nM0pESYpH0xGOBcCTzt5pXtZ4CB.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Iho_Pe9VqkM",
+      "trailerId": "Iho_Pe9VqkM",
+      "description": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "releaseDate": "2026-11-19"
+    }
+  },
+  "thesurrender": {
+    "fetchedAt": "2026-12-01T03:36:37.704Z",
+    "meta": {
+      "title": "The Surrender",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=ypLKyzBPPTg",
+      "trailerId": "ypLKyzBPPTg",
+      "description": "A fraught mother-daughter relationship is put to a terrifying test when the family patriarch dies, and the grieving mother hires a mysterious stranger to bring her husband back from the dead.",
+      "releaseDate": "2025-11-06"
+    }
+  },
+  "violentnight2": {
+    "fetchedAt": "2026-12-01T03:36:38.033Z",
+    "meta": {
+      "title": "Violent Night 2",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+      "trailerId": "FmM2giDwLAE",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "releaseDate": "2026-12-02"
+    }
   }
 }
