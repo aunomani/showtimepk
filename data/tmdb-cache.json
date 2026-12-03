@@ -1263,5 +1263,31 @@
       "description": "When an ancient Irish entity abducts Mary Eldritch, her step-dad Greg is forced to team up with the one person that may be able to save his adopted daughter: her deadbeat boyfriend Harvey. As hundreds of slimy monsters run amok, Greg and Harvey have to learn to work together as a monster fighting team before it's too late for everyone.",
       "releaseDate": "2025-09-20"
     }
+  },
+  "avengersdoomsday": {
+    "fetchedAt": "2026-12-03T22:50:21.888Z",
+    "meta": {
+      "title": "Avengers: Doomsday",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "trailerId": "Wb8Tq_HD4E8",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "releaseDate": "2026-12-16"
+    }
+  },
+  "dunepartthree": {
+    "fetchedAt": "2026-12-03T22:50:22.310Z",
+    "meta": {
+      "title": "Dune: Part Three",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+      "trailerId": "uJqaGLmZpGo",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "releaseDate": "2026-12-15"
+    }
+  },
+  "inherit(thai)": {
+    "fetchedAt": "2026-12-03T22:50:22.599Z",
+    "meta": null
   }
 }

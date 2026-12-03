@@ -1,4 +1,12 @@
 {
+  "AVENGERS: DOOMSDAY": {
+    "title": "Avengers: Doomsday",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "trailerId": "Wb8Tq_HD4E8",
+    "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "releaseDate": "2026-12-16"
+  },
   "BABIL'IN LANETI": {
     "title": "Babil'in Laneti",
     "posterUrl": "https://image.tmdb.org/t/p/w500/lmgChSkRJuj3oJEEhNlWrf7qrBu.jpg",
@@ -39,21 +47,21 @@
     "description": "When an ancient Irish entity abducts Mary Eldritch, her step-dad Greg is forced to team up with the one person that may be able to save his adopted daughter: her deadbeat boyfriend Harvey. As hundreds of slimy monsters run amok, Greg and Harvey have to learn to work together as a monster fighting team before it's too late for everyone.",
     "releaseDate": "2025-09-20"
   },
-  "FOCKER IN-LAW": {
-    "title": "Focker In-Law",
+  "DUNE: PART THREE": {
+    "title": "Dune: Part Three",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+    "trailerId": "uJqaGLmZpGo",
+    "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "releaseDate": "2026-12-15"
+  },
+  "FOCKER-IN-LAW": {
+    "title": "Focker-In-Law",
     "posterUrl": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
     "trailerUrl": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
     "trailerId": "9CKu3WoMYCg",
     "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "releaseDate": "2026-11-21"
-  },
-  "GHOST SCHOOL": {
-    "title": "Ghost School",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/d36eqygq3ReUBgS2ytmjrho26OH.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=UqISGrtizwQ",
-    "trailerId": "UqISGrtizwQ",
-    "description": "Rabia, a ten-year-old Pakistani girl sets out to find why her only school in the village is closed. This fable is a ghost story with a tinge of magical-realism that explores corruption from a child's perspective.",
-    "releaseDate": "2026-07-30"
   },
   "GODZILLA MINUS ZERO": {
     "title": "Godzilla Minus Zero",
@@ -62,12 +70,6 @@
     "trailerId": "Pu0pH5BuCPM",
     "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
     "releaseDate": "2026-11-03"
-  },
-  "GODZILLA MINUS ZERO JAPANESE": {
-    "title": "Godzilla Minus Zero Japanese",
-    "posterUrl": "",
-    "trailerUrl": "",
-    "trailerId": ""
   },
   "HERSHEY": {
     "title": "Hershey",
@@ -101,8 +103,8 @@
     "description": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
     "releaseDate": "2026-11-19"
   },
-  "JANJ ABBEY DI": {
-    "title": "Janj Abbey Di",
+  "INHERIT (THAI )": {
+    "title": "Inherit (Thai )",
     "posterUrl": "",
     "trailerUrl": "",
     "trailerId": ""
@@ -114,14 +116,6 @@
     "trailerId": "MLwTyQOhBkw",
     "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "releaseDate": "2026-11-13"
-  },
-  "RESIDENT EVIL": {
-    "title": "Resident Evil",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=mNd1gb19A-c",
-    "trailerId": "mNd1gb19A-c",
-    "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-    "releaseDate": "2026-09-16"
   },
   "SANJOG": {
     "title": "Sanjog",
