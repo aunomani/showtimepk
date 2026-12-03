@@ -1136,7 +1136,7 @@
     "meta": null
   },
   "godzillaminuszerojapanese": {
-    "fetchedAt": "2026-12-01T03:36:36.776Z",
+    "fetchedAt": "2026-12-03T08:44:41.824Z",
     "meta": null
   },
   "babilinlaneti": {
@@ -1206,7 +1206,7 @@
     }
   },
   "janjabbeydi": {
-    "fetchedAt": "2026-12-01T03:36:37.408Z",
+    "fetchedAt": "2026-12-03T08:44:42.099Z",
     "meta": null
   },
   "aaglagaybastimein": {
@@ -1251,6 +1251,17 @@
       "trailerId": "FmM2giDwLAE",
       "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "releaseDate": "2026-12-02"
+    }
+  },
+  "curseofcrom2cromsfury": {
+    "fetchedAt": "2026-12-03T08:44:41.513Z",
+    "meta": {
+      "title": "Curse of Crom 2: Crom's Fury",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dMeFBggRmBANCQ5Y2Xl6zzp6cwM.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=T5J9zxDc1AY",
+      "trailerId": "T5J9zxDc1AY",
+      "description": "When an ancient Irish entity abducts Mary Eldritch, her step-dad Greg is forced to team up with the one person that may be able to save his adopted daughter: her deadbeat boyfriend Harvey. As hundreds of slimy monsters run amok, Greg and Harvey have to learn to work together as a monster fighting team before it's too late for everyone.",
+      "releaseDate": "2025-09-20"
     }
   }
 }
