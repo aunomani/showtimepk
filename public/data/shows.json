@@ -1,918 +1,5 @@
 [
   {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Babil'in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "06:00 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Babil'in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:15 PM",
-    "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Babil'in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:45 PM",
-    "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:10 PM",
-    "screen": "Cinema 1",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:20 PM",
-    "screen": "Cinema 2",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:15 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Godzilla Minus Zero (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:20 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Godzilla Minus Zero (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:15 PM",
-    "screen": "Cinema 10",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Godzilla Minus Zero (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:30 PM",
-    "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:10 PM",
-    "screen": "Cinema 2",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:35 PM",
-    "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:05 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:25 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:45 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "Cinema 1",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:20 PM",
-    "screen": "Cinema 2",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:10 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:10 PM",
-    "screen": "Cinema 10",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "Cinema 1",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:05 PM",
-    "screen": "Cinema 1",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:25 PM",
-    "screen": "Cinema 2",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "06:15 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "Cinema 10",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:55 PM",
-    "screen": "Cinema 10",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "06:05 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "Royal Cinema",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:05 PM",
-    "screen": "Royal Cinema",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:10 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:15 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:20 PM",
-    "screen": "Cinema 3",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:05 PM",
-    "screen": "Royal Cinema",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:10 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:45 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:10 PM",
-    "screen": "Royal Cinema",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:45 PM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "Red Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "02:45 PM",
-    "screen": "Gold Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "07:45 PM",
-    "screen": "Gold Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "02:00 PM",
-    "screen": "Red Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:00 PM",
-    "screen": "Red Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "04:45 PM",
-    "screen": "Gold Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:45 PM",
-    "screen": "Gold Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:00 PM",
-    "screen": "Red Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:45 PM",
-    "screen": "Gold Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:45 PM",
-    "screen": "Gold Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:45 PM",
-    "screen": "Red Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:15 PM",
-    "screen": "Gold Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "Red Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:00 PM",
-    "screen": "Platinum Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:45 PM",
-    "screen": "Gold Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:30 PM",
-    "screen": "Red Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "02:45 PM",
-    "screen": "Platinum Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:15 PM",
-    "screen": "Platinum Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Victorian Psycho",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:45 PM",
-    "screen": "Gold Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Victorian Psycho",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:30 PM",
-    "screen": "Red Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:15 PM",
-    "screen": "Gold Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:30 PM",
-    "screen": "Red Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "04:45 PM",
-    "screen": "Platinum Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Karachi",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "09:30 PM",
-    "screen": "Platinum Lounge",
-    "city": "Karachi",
-    "source": "raiha"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "06:30 PM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:30 PM",
-    "screen": "Gold Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "02:00 PM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:00 PM",
-    "screen": "Gold Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "04:15 PM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:30 PM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "02:30 PM",
-    "screen": "Gold Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:15 PM",
-    "screen": "Gold Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "08:30 PM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:00 PM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "sheet"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "sheet"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "sheet"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:00 PM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "sheet"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "11:45 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:00 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:00 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "03:00 PM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "04-Dec-2026",
-    "time": "05:00 PM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "07:00 PM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "04-Dec-2026",
-    "time": "10:00 PM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
     "movie": "Babil'in Laneti (Urdu Dubbed)",
@@ -1218,17 +305,6 @@
     "time": "03:30 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Babil'in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:30 AM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
     "source": "cinepax"
   },
   {
@@ -1360,17 +436,6 @@
     "date": "05-Dec-2026",
     "time": "04:00 PM",
     "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:15 AM",
-    "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -1798,17 +863,6 @@
     "movie": "Babil'in Laneti (Urdu Dubbed)",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "01:00 AM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Babil'in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "03:30 PM",
     "screen": "Cinema 4",
     "city": "Karachi",
@@ -1833,17 +887,6 @@
     "date": "05-Dec-2026",
     "time": "05:25 PM",
     "screen": "Cinema 11",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:40 AM",
-    "screen": "Cinema 3",
     "city": "Karachi",
     "source": "nueplex"
   },
@@ -1963,17 +1006,6 @@
     "movie": "Inherit (Subtitles)",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "12:25 AM",
-    "screen": "Cinema 2",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "07:55 PM",
     "screen": "Cinema 2",
     "city": "Karachi",
@@ -2073,17 +1105,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "12:05 AM",
-    "screen": "Cinema 1",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "12:30 PM",
     "screen": "Cinema 1",
     "city": "Karachi",
@@ -2130,17 +1151,6 @@
     "date": "05-Dec-2026",
     "time": "07:50 PM",
     "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex Askari IV",
-    "location": "Askari IV",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:10 AM",
-    "screen": "Cinema 10",
     "city": "Karachi",
     "source": "nueplex"
   },
@@ -2206,17 +1216,6 @@
     "format": "2D",
     "date": "05-Dec-2026",
     "time": "07:50 PM",
-    "screen": "Royal Cinema",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:05 AM",
     "screen": "Royal Cinema",
     "city": "Karachi",
     "source": "nueplex"
@@ -2304,17 +1303,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "12:05 AM",
-    "screen": "Cinema 4",
-    "city": "Karachi",
-    "source": "nueplex"
-  },
-  {
-    "cinema": "Nueplex DHA",
-    "location": "DHA Phase 8",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "03:35 PM",
     "screen": "Cinema 4",
     "city": "Karachi",
@@ -2351,7 +1339,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2362,7 +1350,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2373,7 +1361,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2384,7 +1372,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2395,7 +1383,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2406,7 +1394,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2417,7 +1405,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2428,18 +1416,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Islamabad",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "Red Lounge",
-    "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2450,7 +1427,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2461,7 +1438,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2472,7 +1449,7 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2681,7 +1658,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2692,7 +1669,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2703,18 +1680,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "Gold Lounge",
-    "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2725,7 +1691,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2736,7 +1702,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2747,7 +1713,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2758,7 +1724,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2769,7 +1735,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2780,7 +1746,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2791,18 +1757,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Raiha CineGold",
-    "location": "Bahria Town Lahore",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "12:45 AM",
-    "screen": "Red Lounge",
-    "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2813,7 +1768,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -2824,7 +1779,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -2835,7 +1790,7 @@
     "time": "12:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -2846,7 +1801,7 @@
     "time": "07:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -2857,7 +1812,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -2868,7 +1823,7 @@
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -2879,7 +1834,7 @@
     "time": "05:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -2890,7 +1845,7 @@
     "time": "10:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -3913,7 +2868,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3924,7 +2879,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3935,7 +2890,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3946,7 +2901,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3957,7 +2912,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3968,7 +2923,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3979,7 +2934,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -3990,7 +2945,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4001,7 +2956,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4012,7 +2967,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4023,7 +2978,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4034,7 +2989,7 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4083,6 +3038,28 @@
   {
     "cinema": "Raiha CineGold",
     "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
     "movie": "The Surrender",
     "format": "2D",
     "date": "06-Dec-2026",
@@ -4110,6 +3087,28 @@
     "date": "06-Dec-2026",
     "time": "11:00 PM",
     "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "11:15 PM",
+    "screen": "Platinum Lounge",
     "city": "Karachi",
     "source": "raiha"
   },
@@ -4170,6 +3169,28 @@
   },
   {
     "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
     "location": "Bahria Town Lahore",
     "movie": "Hexed",
     "format": "3D",
@@ -4177,7 +3198,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4188,7 +3209,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4199,7 +3220,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4210,7 +3231,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4221,7 +3242,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4232,7 +3253,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4243,7 +3264,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4254,7 +3275,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4265,7 +3286,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4276,7 +3297,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4287,7 +3308,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4298,7 +3319,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4309,7 +3330,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4320,7 +3341,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -4331,7 +3352,7 @@
     "time": "12:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4342,7 +3363,7 @@
     "time": "07:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4353,7 +3374,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4364,7 +3385,7 @@
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4375,7 +3396,7 @@
     "time": "05:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4386,7 +3407,7 @@
     "time": "10:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -4540,17 +3561,6 @@
     "time": "06:15 PM",
     "screen": "SILVER 3",
     "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "07-Dec-2026",
-    "time": "01:30 PM",
-    "screen": "SCREEN2",
-    "city": "RWP/ISB",
     "source": "cinepax"
   },
   {
@@ -4859,7 +3869,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4870,7 +3880,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4881,7 +3891,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4892,7 +3902,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4903,7 +3913,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4914,7 +3924,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4925,7 +3935,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4936,7 +3946,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4947,7 +3957,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4958,7 +3968,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4969,7 +3979,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4980,7 +3990,205 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "10:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "11:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "08:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "04:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -4991,7 +4199,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5002,7 +4210,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5013,7 +4221,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5024,7 +4232,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5035,7 +4243,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5046,7 +4254,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5057,7 +4265,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5068,7 +4276,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5079,7 +4287,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5090,7 +4298,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5101,7 +4309,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5112,7 +4320,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5123,7 +4331,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5134,7 +4342,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -5145,7 +4353,7 @@
     "time": "12:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5156,7 +4364,7 @@
     "time": "07:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5167,7 +4375,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5178,7 +4386,7 @@
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5189,7 +4397,7 @@
     "time": "05:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5200,7 +4408,7 @@
     "time": "10:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5343,7 +4551,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5354,7 +4562,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5365,7 +4573,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5376,7 +4584,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5387,7 +4595,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5398,7 +4606,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5409,7 +4617,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5420,7 +4628,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5431,7 +4639,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5442,7 +4650,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5453,7 +4661,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5464,7 +4672,205 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "10:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "11:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "08:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "04:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5475,7 +4881,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5486,7 +4892,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5497,7 +4903,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5508,7 +4914,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5519,7 +4925,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5530,7 +4936,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5541,7 +4947,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5552,7 +4958,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5563,7 +4969,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5574,7 +4980,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5585,7 +4991,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5596,7 +5002,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5607,7 +5013,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5618,7 +5024,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -5629,7 +5035,7 @@
     "time": "12:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5640,7 +5046,7 @@
     "time": "07:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5651,7 +5057,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5662,7 +5068,7 @@
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5673,7 +5079,7 @@
     "time": "05:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5684,7 +5090,73 @@
     "time": "10:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "11:45 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "07:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "03:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "05:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -5772,7 +5244,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5783,7 +5255,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5794,7 +5266,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5805,7 +5277,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5816,7 +5288,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5827,7 +5299,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5838,7 +5310,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5849,7 +5321,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5860,7 +5332,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5871,7 +5343,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5882,7 +5354,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5893,7 +5365,205 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "11:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "08:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "04:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5904,7 +5574,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5915,7 +5585,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5926,7 +5596,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5937,7 +5607,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5948,7 +5618,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5959,7 +5629,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5970,7 +5640,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5981,7 +5651,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -5992,7 +5662,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6003,7 +5673,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6014,7 +5684,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6025,7 +5695,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6036,7 +5706,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6047,7 +5717,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -6058,7 +5728,7 @@
     "time": "11:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6069,7 +5739,7 @@
     "time": "06:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6080,7 +5750,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6091,7 +5761,7 @@
     "time": "11:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6102,7 +5772,73 @@
     "time": "09:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "12:30 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "11:45 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "07:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "03:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "05:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6190,7 +5926,7 @@
     "time": "05:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6201,7 +5937,7 @@
     "time": "02:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6212,7 +5948,7 @@
     "time": "07:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6223,7 +5959,7 @@
     "time": "12:30 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6234,7 +5970,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6245,7 +5981,7 @@
     "time": "09:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6256,7 +5992,7 @@
     "time": "04:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6267,7 +6003,7 @@
     "time": "11:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6278,7 +6014,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6289,7 +6025,7 @@
     "time": "07:00 PM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6300,7 +6036,7 @@
     "time": "09:45 PM",
     "screen": "Gold Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6311,7 +6047,205 @@
     "time": "11:30 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "11:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "08:45 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "06:45 PM",
+    "screen": "Red Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Karachi",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "Platinum Lounge",
+    "city": "Karachi",
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6322,7 +6256,7 @@
     "time": "06:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6333,7 +6267,7 @@
     "time": "06:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6344,7 +6278,7 @@
     "time": "02:00 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6355,7 +6289,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6366,7 +6300,7 @@
     "time": "08:30 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6377,7 +6311,7 @@
     "time": "04:15 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6388,7 +6322,7 @@
     "time": "10:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6399,7 +6333,7 @@
     "time": "03:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6410,7 +6344,7 @@
     "time": "11:00 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6421,7 +6355,7 @@
     "time": "11:15 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6432,7 +6366,7 @@
     "time": "10:45 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6443,7 +6377,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6454,7 +6388,7 @@
     "time": "01:00 PM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6465,7 +6399,7 @@
     "time": "08:30 PM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -6476,7 +6410,7 @@
     "time": "12:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6487,7 +6421,7 @@
     "time": "07:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6498,7 +6432,7 @@
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6509,7 +6443,7 @@
     "time": "05:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6520,7 +6454,73 @@
     "time": "10:00 PM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "11:45 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "07:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "03:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
+  },
+  {
+    "cinema": "The Arena",
+    "location": "Bahria Orchard",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "05:00 PM",
+    "screen": "",
+    "city": "Lahore",
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -6640,6 +6640,17 @@
     "date": "11-Dec-2026",
     "time": "06:00 PM",
     "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Curse of Crom 2: Croms Fury",
+    "format": "2D",
+    "date": "11-Dec-2026",
+    "time": "08:15 PM",
+    "screen": "SCREEN2",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -6938,7 +6949,7 @@
     "time": "12:00 AM",
     "screen": "Red Lounge",
     "city": "RWP/ISB",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6949,7 +6960,7 @@
     "time": "12:30 AM",
     "screen": "Gold Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "Raiha CineGold",
@@ -6960,7 +6971,7 @@
     "time": "12:45 AM",
     "screen": "Red Lounge",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "raiha"
   },
   {
     "cinema": "The Arena",
@@ -6971,7 +6982,7 @@
     "time": "12:00 AM",
     "screen": "",
     "city": "Karachi",
-    "source": "sheet"
+    "source": "arena"
   },
   {
     "cinema": "The Arena",
@@ -7344,6 +7355,83 @@
     "date": "18-Dec-2026",
     "time": "11:00 PM",
     "screen": "SCREEN5",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "11:45 PM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "18-Dec-2026",
+    "time": "03:00 PM",
+    "screen": "SCREEN3",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "18-Dec-2026",
+    "time": "06:00 PM",
+    "screen": "SCREEN3",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "18-Dec-2026",
+    "time": "09:00 PM",
+    "screen": "SCREEN3",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday (Urdu Dubbed)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "02:45 PM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday (Urdu Dubbed)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "08:45 PM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Dune: Part Three",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "05:45 PM",
+    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -8099,6 +8187,17 @@
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
     "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "19-Dec-2026",
+    "time": "12:00 PM",
+    "screen": "SCREEN3",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "03:15 PM",
@@ -8147,6 +8246,28 @@
     "date": "19-Dec-2026",
     "time": "06:15 PM",
     "screen": "SCREEN 1- SILVER",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday (Urdu Dubbed)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday (Urdu Dubbed)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "SCREEN3",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -9346,6 +9467,17 @@
     "date": "21-Dec-2026",
     "time": "06:00 PM",
     "screen": "SCREEN 1- SILVER",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Dune: Part Three",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "11:45 PM",
+    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
