@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T08:14:38.820Z",
-  "totalShows": 946,
+  "updatedAt": "2026-12-04T18:39:37.351Z",
+  "totalShows": 966,
   "sources": {
     "cinepax": {
-      "count": 277,
+      "count": 288,
       "from": "live"
     },
     "arena": {
@@ -11,25 +11,16 @@
       "from": "live"
     },
     "cinestar": {
-      "count": 105,
+      "count": 114,
+      "from": "live"
+    },
+    "nueplex": {
+      "count": 144,
       "from": "live"
     },
     "raiha": {
       "count": 600,
       "from": "live"
-    },
-    "nueplex": {
-      "count": 0,
-      "from": "none",
-      "error": "The operation was aborted due to timeout"
-    },
-    "fallback:nueplex-askari": {
-      "count": 98,
-      "from": "previous"
-    },
-    "fallback:nueplex-dha": {
-      "count": 46,
-      "from": "previous"
     }
   }
 }
