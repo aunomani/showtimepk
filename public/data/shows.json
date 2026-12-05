@@ -13,17 +13,6 @@
   {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
-    "movie": "Carry On Jatta 4",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "SILVER 3",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
     "movie": "Inherit (Subtitles)",
     "format": "2D",
     "date": "05-Dec-2026",
@@ -74,28 +63,6 @@
     "time": "03:45 PM",
     "screen": "Gold Screen",
     "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "Gold Screen",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "SCREEN2",
-    "city": "RWP/ISB",
     "source": "cinepax"
   },
   {
@@ -179,17 +146,6 @@
     "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
     "movie": "Hexed",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "SCREEN 2 - PLATINUM",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Hexed",
     "format": "3D",
     "date": "05-Dec-2026",
     "time": "05:00 PM",
@@ -216,17 +172,6 @@
     "date": "05-Dec-2026",
     "time": "02:30 PM",
     "screen": "SCREEN 1- SILVER",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -313,17 +258,6 @@
     "movie": "Belkis (Urdu Dubbed)",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "05:30 PM",
     "screen": "GOLD-2",
     "city": "Karachi",
@@ -368,17 +302,6 @@
     "movie": "Hexed",
     "format": "3D",
     "date": "05-Dec-2026",
-    "time": "01:45 PM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "05-Dec-2026",
     "time": "03:45 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
@@ -403,17 +326,6 @@
     "date": "05-Dec-2026",
     "time": "07:30 PM",
     "screen": "GOLD-2",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Spider-Man: Brand New Day",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "PLATINUM",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -497,33 +409,11 @@
   {
     "cinema": "Cinepax",
     "location": "Packages Mall Lahore",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
     "movie": "Carry On Jatta 4",
     "format": "2D",
     "date": "05-Dec-2026",
     "time": "07:45 PM",
     "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:45 PM",
-    "screen": "Platinum 2",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -567,17 +457,6 @@
     "format": "2D",
     "date": "05-Dec-2026",
     "time": "04:30 PM",
-    "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "05-Dec-2026",
-    "time": "01:30 PM",
     "screen": "Screen 4",
     "city": "Lahore",
     "source": "cinepax"
@@ -1809,17 +1688,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
@@ -1941,17 +1809,6 @@
     "movie": "The Hunger Games: Sunrise On The Reaping",
     "format": "2D",
     "date": "05-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "05-Dec-2026",
     "time": "07:00 PM",
     "screen": "",
     "city": "RWP/ISB",
@@ -2058,6 +1915,39 @@
   },
   {
     "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "SCREEN2",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Hexed",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
     "movie": "Babil'in Laneti (Urdu Dubbed)",
     "format": "2D",
@@ -2065,6 +1955,72 @@
     "time": "12:00 AM",
     "screen": "GOLD-2",
     "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "GOLD-2",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Hexed",
+    "format": "3D",
+    "date": "06-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Spider-Man: Brand New Day",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "PLATINUM",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "06-Dec-2026",
+    "time": "01:30 PM",
+    "screen": "Screen 4",
+    "city": "Lahore",
     "source": "cinepax"
   },
   {
@@ -3544,6 +3500,17 @@
   {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
+    "movie": "Carry On Jatta 4",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "SILVER 3",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
     "movie": "Sanjog (Punjabi)",
     "format": "2D",
     "date": "07-Dec-2026",
@@ -3560,6 +3527,17 @@
     "date": "07-Dec-2026",
     "time": "06:15 PM",
     "screen": "SILVER 3",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "Gold Screen",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -4541,6 +4519,17 @@
     "screen": "",
     "city": "RWP/ISB",
     "source": "arena"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Carry On Jatta 4",
+    "format": "2D",
+    "date": "08-Dec-2026",
+    "time": "05:15 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
+    "source": "cinepax"
   },
   {
     "cinema": "Raiha CineGold",
@@ -9490,6 +9479,17 @@
     "time": "02:15 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "12:15 PM",
+    "screen": "PLATINUM",
+    "city": "Karachi",
     "source": "cinepax"
   },
   {
