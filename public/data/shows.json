@@ -93,17 +93,6 @@
     "movie": "Belkis (Urdu Dubbed)",
     "format": "2D",
     "date": "06-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "SCREEN2",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "06-Dec-2026",
     "time": "11:15 PM",
     "screen": "SCREEN2",
     "city": "RWP/ISB",
@@ -181,17 +170,6 @@
     "movie": "Hexed",
     "format": "2D",
     "date": "06-Dec-2026",
-    "time": "12:45 PM",
-    "screen": "SCREEN 1- SILVER",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "06-Dec-2026",
     "time": "05:00 PM",
     "screen": "SCREEN 1- SILVER",
     "city": "RWP/ISB",
@@ -216,17 +194,6 @@
     "date": "06-Dec-2026",
     "time": "02:30 PM",
     "screen": "SCREEN 1- SILVER",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "06-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -294,17 +261,6 @@
     "time": "03:30 PM",
     "screen": "SCREEN2",
     "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "06-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
     "source": "cinepax"
   },
   {
@@ -398,17 +354,6 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
-    "movie": "Spider-Man: Brand New Day",
-    "format": "2D",
-    "date": "06-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
     "movie": "The Hunger Games: Sunrise On The Reaping",
     "format": "2D",
     "date": "06-Dec-2026",
@@ -469,17 +414,6 @@
     "date": "06-Dec-2026",
     "time": "10:45 PM",
     "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "06-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "Screen 5",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -1842,17 +1776,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "06-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "06-Dec-2026",
     "time": "03:00 PM",
     "screen": "",
     "city": "Karachi",
@@ -1964,17 +1887,6 @@
     "format": "3D",
     "date": "06-Dec-2026",
     "time": "05:00 PM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "06-Dec-2026",
-    "time": "12:00 AM",
     "screen": "",
     "city": "RWP/ISB",
     "source": "arena"
@@ -2106,6 +2018,17 @@
     "movie": "Belkis (Urdu Dubbed)",
     "format": "2D",
     "date": "07-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "SCREEN2",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "07-Dec-2026",
     "time": "06:15 PM",
     "screen": "SCREEN 1- SILVER",
     "city": "RWP/ISB",
@@ -2130,6 +2053,17 @@
     "date": "07-Dec-2026",
     "time": "04:00 PM",
     "screen": "SCREEN 1- SILVER",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -2340,6 +2274,17 @@
     "time": "08:45 PM",
     "screen": "PLATINUM",
     "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "07-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
     "source": "cinepax"
   },
   {
@@ -4281,10 +4226,43 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
+    "movie": "Hexed",
+    "format": "3D",
+    "date": "09-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Hexed",
+    "format": "3D",
+    "date": "09-Dec-2026",
+    "time": "03:15 PM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
     "movie": "The Hunger Games: Sunrise On The Reaping",
     "format": "2D",
     "date": "09-Dec-2026",
-    "time": "05:45 PM",
+    "time": "05:30 PM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:45 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
@@ -5201,17 +5179,6 @@
     "screen": "",
     "city": "RWP/ISB",
     "source": "arena"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "The Hunger Games: Sunrise On The Reaping",
-    "format": "2D",
-    "date": "10-Dec-2026",
-    "time": "05:30 PM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
   },
   {
     "cinema": "Nueplex Askari IV",
@@ -6569,6 +6536,17 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "12-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "GOLD-2",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
     "movie": "Curse of Crom 2: Croms Fury",
     "format": "2D",
     "date": "12-Dec-2026",
@@ -6585,6 +6563,17 @@
     "date": "12-Dec-2026",
     "time": "11:45 PM",
     "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Spider-Man: Brand New Day",
+    "format": "2D",
+    "date": "12-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "PLATINUM",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -6705,6 +6694,17 @@
     "format": "2D",
     "date": "14-Dec-2026",
     "time": "11:30 PM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "The Hunger Games: Sunrise On The Reaping",
+    "format": "2D",
+    "date": "14-Dec-2026",
+    "time": "05:45 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
