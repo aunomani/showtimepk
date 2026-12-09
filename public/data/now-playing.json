@@ -37,6 +37,14 @@
     "description": "A romantic deception spirals into household chaos when a family must construct an elaborate web of lies to conceal a secret relationship.",
     "releaseDate": "2026-06-25"
   },
+  "CLAYFACE": {
+    "title": "Clayface",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
+    "trailerId": "f7jlCqdtwdM",
+    "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "releaseDate": "2026-10-19"
+  },
   "CURSE OF CROM 2: CROMS FURY": {
     "title": "Curse of Crom 2: Croms Fury",
     "posterUrl": "https://image.tmdb.org/t/p/w500/dMeFBggRmBANCQ5Y2Xl6zzp6cwM.jpg",
@@ -58,6 +66,14 @@
     "posterUrl": "",
     "trailerUrl": "",
     "trailerId": ""
+  },
+  "FOCKER-IN-LAW": {
+    "title": "Focker-In-Law",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
+    "trailerId": "9CKu3WoMYCg",
+    "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+    "releaseDate": "2026-11-21"
   },
   "GODZILLA MINUS ZERO": {
     "title": "Godzilla Minus Zero",

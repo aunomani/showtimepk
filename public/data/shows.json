@@ -13,33 +13,11 @@
   {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
-    "movie": "Carry On Jatta 4",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "SILVER 3",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
     "movie": "Inherit (Thai ) (Urdu Dubbed)",
     "format": "2D",
     "date": "09-Dec-2026",
     "time": "05:45 PM",
     "screen": "Gold Screen",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "03:45 PM",
-    "screen": "SILVER 3",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -62,28 +40,6 @@
     "date": "09-Dec-2026",
     "time": "09:00 PM",
     "screen": "SILVER 3",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "03:30 PM",
-    "screen": "Gold Screen",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Amanah Mall Lahore",
-    "movie": "Violent Night 2",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "Gold Screen",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -137,17 +93,6 @@
     "movie": "Sanjog (Punjabi)",
     "format": "2D",
     "date": "09-Dec-2026",
-    "time": "02:15 PM",
-    "screen": "SCREEN4",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "09-Dec-2026",
     "time": "07:15 PM",
     "screen": "SCREEN4",
     "city": "RWP/ISB",
@@ -170,17 +115,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "09-Dec-2026",
-    "time": "04:45 PM",
-    "screen": "SCREEN2",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "09-Dec-2026",
     "time": "08:45 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
@@ -193,17 +127,6 @@
     "format": "2D",
     "date": "09-Dec-2026",
     "time": "11:45 PM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:00 PM",
     "screen": "GOLD-2",
     "city": "Karachi",
     "source": "cinepax"
@@ -244,39 +167,6 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "09-Dec-2026",
-    "time": "01:15 PM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "09-Dec-2026",
-    "time": "03:15 PM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "02:45 PM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
     "movie": "Inherit (Subtitles)",
     "format": "2D",
     "date": "09-Dec-2026",
@@ -288,33 +178,11 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
-    "movie": "Spider-Man: Brand New Day",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "12:45 PM",
-    "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
     "movie": "The Hunger Games: Sunrise on the Reaping",
     "format": "2D",
     "date": "09-Dec-2026",
     "time": "05:30 PM",
     "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "The Hunger Games: Sunrise on the Reaping",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "03:45 PM",
-    "screen": "PLATINUM",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -365,54 +233,10 @@
   {
     "cinema": "Cinepax",
     "location": "Packages Mall Lahore",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:00 PM",
-    "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Belkis (Urdu Dubbed)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "04:15 PM",
-    "screen": "Platinum 2",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
     "movie": "Carry On Jatta 4",
     "format": "2D",
     "date": "09-Dec-2026",
     "time": "07:45 PM",
-    "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Inherit (Subtitles)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:45 PM",
-    "screen": "Platinum 2",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Sanjog (Punjabi)",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "02:45 PM",
     "screen": "Screen 5",
     "city": "Lahore",
     "source": "cinepax"
@@ -436,28 +260,6 @@
     "date": "09-Dec-2026",
     "time": "10:30 PM",
     "screen": "Screen 5",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Spider-Man: Brand New Day",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "04:30 PM",
-    "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "The Hunger Games: Sunrise on the Reaping",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "01:30 PM",
-    "screen": "Screen 4",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -508,32 +310,10 @@
   {
     "cinema": "Cinestar",
     "location": "Raya Golf Resort DHA Phase 6 LHR",
-    "movie": "Hexed",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "03:30 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "cinestar"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Raya Golf Resort DHA Phase 6 LHR",
     "movie": "The Hunger Games: Sunrise on the Reaping",
     "format": "2D",
     "date": "09-Dec-2026",
     "time": "07:00 PM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "cinestar"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Raya Golf Resort DHA Phase 6 LHR",
-    "movie": "Victorian Psycho",
-    "format": "2D",
-    "date": "09-Dec-2026",
-    "time": "05:15 PM",
     "screen": "",
     "city": "Lahore",
     "source": "cinestar"
@@ -546,6 +326,116 @@
     "date": "09-Dec-2026",
     "time": "10:00 PM",
     "screen": "",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Godzilla Minus Zero (Subtitles)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "07:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "07:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "05:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Clayface",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "06:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Focker-In-Law",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "09-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 1",
     "city": "Lahore",
     "source": "cinestar"
   },
@@ -1270,17 +1160,6 @@
     "movie": "The Surrender",
     "format": "2D",
     "date": "09-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "",
-    "city": "Karachi",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Icon Tower",
-    "movie": "The Surrender",
-    "format": "2D",
-    "date": "09-Dec-2026",
     "time": "11:00 PM",
     "screen": "",
     "city": "Karachi",
@@ -1391,17 +1270,6 @@
     "movie": "The Hunger Games: Sunrise on the Reaping",
     "format": "2D",
     "date": "09-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "",
-    "city": "RWP/ISB",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "The Hunger Games: Sunrise on the Reaping",
-    "format": "2D",
-    "date": "09-Dec-2026",
     "time": "07:00 PM",
     "screen": "",
     "city": "RWP/ISB",
@@ -1431,6 +1299,50 @@
   },
   {
     "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
+    "movie": "Carry On Jatta 4",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "SILVER 3",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "SILVER 3",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "03:30 PM",
+    "screen": "Gold Screen",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Amanah Mall Lahore",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:15 PM",
+    "screen": "Gold Screen",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
     "location": "Jinnah Park Rawalpindi",
     "movie": "Belkis (Urdu Dubbed)",
     "format": "2D",
@@ -1438,6 +1350,39 @@
     "time": "02:00 PM",
     "screen": "SCREEN2",
     "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:15 PM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "The Surrender",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:45 PM",
+    "screen": "SCREEN2",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "GOLD-2",
+    "city": "Karachi",
     "source": "cinepax"
   },
   {
@@ -1460,6 +1405,105 @@
     "time": "03:30 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:45 PM",
+    "screen": "GOLD-2",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Spider-Man: Brand New Day",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "12:45 PM",
+    "screen": "PLATINUM",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "PLATINUM",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Belkis (Urdu Dubbed)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:15 PM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Inherit (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:45 PM",
+    "screen": "Screen 5",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Spider-Man: Brand New Day",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 4",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "01:30 PM",
+    "screen": "Screen 4",
+    "city": "Lahore",
     "source": "cinepax"
   },
   {
@@ -1503,6 +1547,182 @@
     "date": "10-Dec-2026",
     "time": "10:00 PM",
     "screen": "",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Godzilla Minus Zero (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "02:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Godzilla Minus Zero (Subtitles)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "07:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Hexed",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "07:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "05:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Victorian Psycho",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "05:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Clayface",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "06:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Focker-In-Law",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Hexed",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "03:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Sanjog (Punjabi)",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "05:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "The Hunger Games: Sunrise on the Reaping",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "04:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Violent Night 2",
+    "format": "2D",
+    "date": "10-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 1",
     "city": "Lahore",
     "source": "cinestar"
   },
@@ -2678,18 +2898,7 @@
     "movie": "Hexed",
     "format": "3D",
     "date": "11-Dec-2026",
-    "time": "02:45 PM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Hexed",
-    "format": "3D",
-    "date": "11-Dec-2026",
-    "time": "04:45 PM",
+    "time": "04:00 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
@@ -2722,7 +2931,7 @@
     "movie": "The Hunger Games: Sunrise on the Reaping",
     "format": "2D",
     "date": "11-Dec-2026",
-    "time": "09:00 PM",
+    "time": "09:15 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
@@ -3019,7 +3228,7 @@
     "movie": "Babil in Laneti (Urdu Dubbed)",
     "format": "2D",
     "date": "12-Dec-2026",
-    "time": "12:15 AM",
+    "time": "12:00 AM",
     "screen": "GOLD-2",
     "city": "Karachi",
     "source": "cinepax"
@@ -3063,7 +3272,7 @@
     "movie": "Curse of Crom 2: Croms Fury",
     "format": "2D",
     "date": "12-Dec-2026",
-    "time": "12:00 AM",
+    "time": "12:15 AM",
     "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
@@ -3286,17 +3495,6 @@
     "time": "05:30 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Babil in Laneti (Urdu Dubbed)",
-    "format": "2D",
-    "date": "13-Dec-2026",
-    "time": "12:00 AM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
     "source": "cinepax"
   },
   {
@@ -4160,134 +4358,244 @@
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "11:00 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "12:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "18-Dec-2026",
     "time": "02:45 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "18-Dec-2026",
     "time": "05:30 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "08:15 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "18-Dec-2026",
     "time": "11:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "03:45 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "09:15 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "02:30 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "04:30 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "18-Dec-2026",
     "time": "07:15 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "10:00 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "18-Dec-2026",
     "time": "02:00 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "18-Dec-2026",
+    "time": "05:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
   },
   {
     "cinema": "Cinepax",
@@ -5139,156 +5447,299 @@
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "01:45 AM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "02:45 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "11:00 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "12:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "19-Dec-2026",
     "time": "02:45 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "19-Dec-2026",
     "time": "05:30 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "08:15 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "19-Dec-2026",
     "time": "11:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "12:45 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "03:45 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "09:15 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "19-Dec-2026",
-    "time": "02:30 PM",
-    "screen": "Screen 2",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "19-Dec-2026",
-    "time": "04:30 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "19-Dec-2026",
-    "time": "07:15 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "19-Dec-2026",
-    "time": "10:00 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "12:45 AM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "02:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "19-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "19-Dec-2026",
     "time": "02:00 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "19-Dec-2026",
+    "time": "05:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
   },
   {
     "cinema": "Cinepax",
@@ -5513,156 +5964,299 @@
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "01:45 AM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "02:45 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "11:00 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "12:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "01:45 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "20-Dec-2026",
     "time": "02:45 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "20-Dec-2026",
     "time": "05:30 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "08:15 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "3D",
     "date": "20-Dec-2026",
     "time": "11:00 PM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "12:45 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "03:45 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "09:15 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "20-Dec-2026",
-    "time": "02:30 PM",
-    "screen": "Screen 2",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "20-Dec-2026",
-    "time": "04:30 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "20-Dec-2026",
-    "time": "07:15 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "20-Dec-2026",
-    "time": "10:00 PM",
-    "screen": "Screen 1",
-    "city": "Lahore",
-    "source": "sheet"
-  },
-  {
-    "cinema": "Cinestar",
-    "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "12:45 AM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "02:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "20-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "08:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "11:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
     "format": "2D",
     "date": "20-Dec-2026",
     "time": "02:00 PM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "20-Dec-2026",
+    "time": "05:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
   },
   {
     "cinema": "Cinepax",
@@ -5810,24 +6404,145 @@
   {
     "cinema": "Cinestar",
     "location": "Township Commercial Area LHR",
-    "movie": "Avengers: Doomsday",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "21-Dec-2026",
     "time": "01:45 AM",
     "screen": "Screen 2",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "02:45 AM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "21-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "21-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "09:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "12:45 AM",
+    "screen": "Screen 3",
+    "city": "Lahore",
+    "source": "cinestar"
   },
   {
     "cinema": "Cinestar",
     "location": "Xinhua Mall Gulberg III LHR",
-    "movie": "Dune: Part Three",
+    "movie": "Avengers: Doomsday (Advance Booking)",
     "format": "2D",
     "date": "21-Dec-2026",
     "time": "12:45 AM",
     "screen": "Screen 1",
     "city": "Lahore",
-    "source": "sheet"
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "21-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "21-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
   },
   {
     "cinema": "Cinepax",
@@ -5839,5 +6554,313 @@
     "screen": "SILVER 3",
     "city": "Lahore",
     "source": "cinepax"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "22-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "22-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "09:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "22-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "22-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "23-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "23-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "09:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "23-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "23-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "01:00 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "24-Dec-2026",
+    "time": "03:45 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "24-Dec-2026",
+    "time": "06:30 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "09:15 PM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "04:30 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "3D",
+    "date": "24-Dec-2026",
+    "time": "07:15 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "10:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Xinhua Mall Gulberg III LHR",
+    "movie": "Dune: Part Three (Advance Booking)",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "02:00 PM",
+    "screen": "Screen 1",
+    "city": "Lahore",
+    "source": "cinestar"
+  },
+  {
+    "cinema": "Cinestar",
+    "location": "Township Commercial Area LHR",
+    "movie": "Avengers: Doomsday (Advance Booking)",
+    "format": "2D",
+    "date": "25-Dec-2026",
+    "time": "12:00 AM",
+    "screen": "Screen 2",
+    "city": "Lahore",
+    "source": "cinestar"
   }
 ]
