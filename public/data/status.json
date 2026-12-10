@@ -1,26 +1,34 @@
 {
-  "updatedAt": "2026-12-10T03:57:10.165Z",
-  "totalShows": 570,
+  "updatedAt": "2026-12-10T23:47:01.614Z",
+  "totalShows": 659,
   "sources": {
+    "cinestar": {
+      "count": 154,
+      "from": "live"
+    },
     "cinepax": {
-      "count": 293,
+      "count": 281,
       "from": "live"
     },
     "nueplex": {
-      "count": 64,
+      "count": 114,
       "from": "live"
     },
     "arena": {
-      "count": 18,
-      "from": "live"
-    },
-    "cinestar": {
-      "count": 151,
+      "count": 107,
       "from": "live"
     },
     "raiha": {
-      "count": 88,
-      "from": "live"
+      "count": 0,
+      "from": "none"
+    },
+    "fallback:raiha-lhr": {
+      "count": 2,
+      "from": "sheet"
+    },
+    "fallback:raiha-isb": {
+      "count": 1,
+      "from": "sheet"
     }
   }
 }

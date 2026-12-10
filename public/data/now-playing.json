@@ -13,8 +13,8 @@
     "trailerUrl": "",
     "trailerId": ""
   },
-  "BABIL IN LANETI": {
-    "title": "Babil in Laneti",
+  "BABIL'IN LANETI": {
+    "title": "Babil'in Laneti",
     "posterUrl": "https://image.tmdb.org/t/p/w500/lmgChSkRJuj3oJEEhNlWrf7qrBu.jpg",
     "trailerUrl": "",
     "trailerId": "",
@@ -45,8 +45,8 @@
     "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19"
   },
-  "CURSE OF CROM 2: CROMS FURY": {
-    "title": "Curse of Crom 2: Croms Fury",
+  "CURSE OF CROM 2: CROM'S FURY": {
+    "title": "Curse of Crom 2: Crom's Fury",
     "posterUrl": "https://image.tmdb.org/t/p/w500/dMeFBggRmBANCQ5Y2Xl6zzp6cwM.jpg",
     "trailerUrl": "https://www.youtube.com/watch?v=T5J9zxDc1AY",
     "trailerId": "T5J9zxDc1AY",
@@ -66,14 +66,6 @@
     "posterUrl": "",
     "trailerUrl": "",
     "trailerId": ""
-  },
-  "FOCKER-IN-LAW": {
-    "title": "Focker-In-Law",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
-    "trailerId": "9CKu3WoMYCg",
-    "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-    "releaseDate": "2026-11-21"
   },
   "GODZILLA MINUS ZERO": {
     "title": "Godzilla Minus Zero",
@@ -105,6 +97,14 @@
     "trailerUrl": "",
     "trailerId": ""
   },
+  "OTHER MOMMY": {
+    "title": "Other Mommy",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=-mnTITqqiT0",
+    "trailerId": "-mnTITqqiT0",
+    "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "releaseDate": "2026-10-07"
+  },
   "SANJOG": {
     "title": "Sanjog",
     "posterUrl": "https://image.tmdb.org/t/p/w500/qzYMDTnAvH19dmR1lI3jCHJ2PuN.jpg",
@@ -120,6 +120,14 @@
     "trailerId": "P3uI5sLosKU",
     "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "releaseDate": "2026-07-29"
+  },
+  "THE CAT IN THE HAT": {
+    "title": "The Cat In The Hat",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tYH4rQZlHtuFSeDS0bsV17khvJC.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+    "trailerId": "tkZpcypT8Z4",
+    "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "releaseDate": "2026-11-04"
   },
   "THE HUNGER GAMES: SUNRISE ON THE REAPING": {
     "title": "The Hunger Games: Sunrise on the Reaping",
