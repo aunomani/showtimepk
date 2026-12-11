@@ -1297,5 +1297,16 @@
   "dunepartthree(advancebooking)": {
     "fetchedAt": "2026-12-10T03:57:26.096Z",
     "meta": null
+  },
+  "jumanjiopenworld": {
+    "fetchedAt": "2026-12-11T16:19:46.308Z",
+    "meta": {
+      "title": "Jumanji: Open World",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "trailerId": "nIw1O3zvOfE",
+      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "releaseDate": "2026-12-23"
+    }
   }
 }
