@@ -13,8 +13,8 @@
     "trailerUrl": "",
     "trailerId": ""
   },
-  "BABIL'IN LANETI": {
-    "title": "Babil'in Laneti",
+  "BABIL IN LANETI": {
+    "title": "Babil in Laneti",
     "posterUrl": "https://image.tmdb.org/t/p/w500/lmgChSkRJuj3oJEEhNlWrf7qrBu.jpg",
     "trailerUrl": "",
     "trailerId": "",
@@ -37,8 +37,16 @@
     "description": "A romantic deception spirals into household chaos when a family must construct an elaborate web of lies to conceal a secret relationship.",
     "releaseDate": "2026-06-25"
   },
+  "CLAYFACE": {
+    "title": "Clayface",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
+    "trailerId": "f7jlCqdtwdM",
+    "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "releaseDate": "2026-10-19"
+  },
   "CURSE OF CROM 2: CROM'S FURY": {
-    "title": "Curse of Crom 2: Crom's Fury",
+    "title": "Curse Of Crom 2: Crom's Fury",
     "posterUrl": "https://image.tmdb.org/t/p/w500/dMeFBggRmBANCQ5Y2Xl6zzp6cwM.jpg",
     "trailerUrl": "https://www.youtube.com/watch?v=T5J9zxDc1AY",
     "trailerId": "T5J9zxDc1AY",
@@ -97,6 +105,22 @@
     "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "releaseDate": "2026-12-23"
   },
+  "OTHER MOMMY": {
+    "title": "Other Mommy",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=-mnTITqqiT0",
+    "trailerId": "-mnTITqqiT0",
+    "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "releaseDate": "2026-10-07"
+  },
+  "RESIDENT EVIL": {
+    "title": "Resident Evil",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+    "trailerId": "mNd1gb19A-c",
+    "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+    "releaseDate": "2026-09-16"
+  },
   "SANJOG": {
     "title": "Sanjog",
     "posterUrl": "https://image.tmdb.org/t/p/w500/qzYMDTnAvH19dmR1lI3jCHJ2PuN.jpg",
@@ -113,8 +137,16 @@
     "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "releaseDate": "2026-07-29"
   },
+  "THE CAT IN THE HAT": {
+    "title": "The Cat In The Hat",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tYH4rQZlHtuFSeDS0bsV17khvJC.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+    "trailerId": "tkZpcypT8Z4",
+    "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "releaseDate": "2026-11-04"
+  },
   "THE HUNGER GAMES: SUNRISE ON THE REAPING": {
-    "title": "The Hunger Games: Sunrise on the Reaping",
+    "title": "The Hunger Games: Sunrise On The Reaping",
     "posterUrl": "https://image.tmdb.org/t/p/w500/j1MNyNNgNQL6f27cb3m3uKaPKd6.jpg",
     "trailerUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
     "trailerId": "Dr060OLTodE",
@@ -144,5 +176,13 @@
     "trailerId": "FmM2giDwLAE",
     "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "releaseDate": "2026-12-02"
+  },
+  "WILDWOOD": {
+    "title": "Wildwood",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=bJQGtSeLPII",
+    "trailerId": "bJQGtSeLPII",
+    "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+    "releaseDate": "2026-10-19"
   }
 }
