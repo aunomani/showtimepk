@@ -1291,11 +1291,11 @@
     "meta": null
   },
   "avengersdoomsday(advancebooking)": {
-    "fetchedAt": "2026-12-12T10:01:55.752Z",
+    "fetchedAt": "2026-12-14T15:19:05.556Z",
     "meta": null
   },
   "dunepartthree(advancebooking)": {
-    "fetchedAt": "2026-12-12T10:01:56.213Z",
+    "fetchedAt": "2026-12-14T15:19:06.467Z",
     "meta": null
   },
   "jumanjiopenworld": {
@@ -1308,5 +1308,9 @@
       "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "releaseDate": "2026-12-23"
     }
+  },
+  "darenijaat(themovie)": {
+    "fetchedAt": "2026-12-14T15:19:06.120Z",
+    "meta": null
   }
 }
