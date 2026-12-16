@@ -1291,11 +1291,11 @@
     "meta": null
   },
   "avengersdoomsday(advancebooking)": {
-    "fetchedAt": "2026-12-14T15:19:05.556Z",
+    "fetchedAt": "2026-12-16T21:32:41.370Z",
     "meta": null
   },
   "dunepartthree(advancebooking)": {
-    "fetchedAt": "2026-12-14T15:19:06.467Z",
+    "fetchedAt": "2026-12-16T21:32:42.388Z",
     "meta": null
   },
   "jumanjiopenworld": {
@@ -1310,7 +1310,18 @@
     }
   },
   "darenijaat(themovie)": {
-    "fetchedAt": "2026-12-14T15:19:06.120Z",
+    "fetchedAt": "2026-12-16T21:32:41.840Z",
     "meta": null
+  },
+  "dune": {
+    "fetchedAt": "2026-12-16T21:32:42.105Z",
+    "meta": {
+      "title": "Dune",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=w0HgHet0sxg",
+      "trailerId": "w0HgHet0sxg",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "releaseDate": "2021-09-15"
+    }
   }
 }

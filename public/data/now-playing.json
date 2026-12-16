@@ -59,6 +59,14 @@
     "trailerUrl": "",
     "trailerId": ""
   },
+  "DUNE": {
+    "title": "Dune",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=w0HgHet0sxg",
+    "trailerId": "w0HgHet0sxg",
+    "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+    "releaseDate": "2021-09-15"
+  },
   "DUNE: PART THREE": {
     "title": "Dune: Part Three",
     "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -151,16 +159,8 @@
     "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "releaseDate": "2026-07-29"
   },
-  "THE CAT IN THE HAT": {
-    "title": "The Cat In The Hat",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tYH4rQZlHtuFSeDS0bsV17khvJC.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-    "trailerId": "tkZpcypT8Z4",
-    "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-    "releaseDate": "2026-11-04"
-  },
   "THE HUNGER GAMES: SUNRISE ON THE REAPING": {
-    "title": "The Hunger Games: Sunrise On The Reaping",
+    "title": "The Hunger Games: Sunrise on the Reaping",
     "posterUrl": "https://image.tmdb.org/t/p/w500/j1MNyNNgNQL6f27cb3m3uKaPKd6.jpg",
     "trailerUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
     "trailerId": "Dr060OLTodE",
