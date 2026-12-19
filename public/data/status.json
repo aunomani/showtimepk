@@ -1,35 +1,29 @@
 {
-  "updatedAt": "2026-12-19T05:56:39.987Z",
-  "totalShows": 1263,
+  "updatedAt": "2026-12-19T12:58:29.343Z",
+  "totalShows": 1169,
   "sources": {
     "cinepax": {
-      "count": 255,
+      "count": 253,
       "from": "live"
     },
     "cinestar": {
-      "count": 96,
+      "count": 81,
       "from": "live"
     },
     "nueplex": {
       "count": 541,
       "from": "live"
     },
-    "raiha": {
-      "count": 0,
-      "from": "none",
-      "error": "every Raiha request failed"
-    },
     "arena": {
-      "count": 0,
-      "from": "none",
-      "error": "every Arena request failed"
+      "count": 61,
+      "from": "live"
+    },
+    "raiha": {
+      "count": 102,
+      "from": "live"
     },
     "fallback:raiha-isb": {
       "count": 72,
-      "from": "previous"
-    },
-    "fallback:raiha-khi": {
-      "count": 114,
       "from": "previous"
     },
     "fallback:raiha-lhr": {
@@ -37,14 +31,6 @@
       "from": "previous"
     },
     "fallback:arena-khi": {
-      "count": 38,
-      "from": "previous"
-    },
-    "fallback:arena-lhr": {
-      "count": 37,
-      "from": "previous"
-    },
-    "fallback:arena-isb": {
       "count": 38,
       "from": "previous"
     }
