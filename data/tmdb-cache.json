@@ -1310,8 +1310,15 @@
     }
   },
   "darenijaat(themovie)": {
-    "fetchedAt": "2026-12-21T06:56:29.005Z",
-    "meta": null
+    "fetchedAt": "2026-12-23T14:40:36.135Z",
+    "meta": {
+      "title": "Dar-e-Nijaat: The Movie",
+      "posterUrl": "",
+      "trailerUrl": "",
+      "trailerId": "",
+      "description": "",
+      "releaseDate": "2027-01-01"
+    }
   },
   "dune": {
     "fetchedAt": "2026-12-16T21:32:42.105Z",
