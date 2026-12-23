@@ -137,17 +137,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "23-Dec-2026",
-    "time": "11:00 AM",
-    "screen": "SCREEN5",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
     "time": "02:00 PM",
     "screen": "SCREEN5",
     "city": "RWP/ISB",
@@ -258,17 +247,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "23-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "SCREEN 2 - PLATINUM",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
     "time": "02:15 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
@@ -357,17 +335,6 @@
     "movie": "Dune: Part Three",
     "format": "2D",
     "date": "23-Dec-2026",
-    "time": "11:45 AM",
-    "screen": "SCREEN4",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Dune: Part Three",
-    "format": "2D",
-    "date": "23-Dec-2026",
     "time": "11:45 PM",
     "screen": "SCREEN4",
     "city": "RWP/ISB",
@@ -382,17 +349,6 @@
     "time": "05:45 PM",
     "screen": "SCREEN4",
     "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
     "source": "cinepax"
   },
   {
@@ -511,17 +467,6 @@
     "movie": "Avengers: Doomsday",
     "format": "3D",
     "date": "23-Dec-2026",
-    "time": "11:45 AM",
-    "screen": "GOLD-1",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "23-Dec-2026",
     "time": "02:45 PM",
     "screen": "GOLD-1",
     "city": "Karachi",
@@ -577,17 +522,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "23-Dec-2026",
-    "time": "11:45 AM",
-    "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
     "time": "05:15 PM",
     "screen": "Screen 4",
     "city": "Lahore",
@@ -601,17 +535,6 @@
     "date": "23-Dec-2026",
     "time": "10:45 PM",
     "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
-    "time": "11:15 AM",
-    "screen": "Platinum 2",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -656,17 +579,6 @@
     "date": "23-Dec-2026",
     "time": "09:00 PM",
     "screen": "C-Max",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "23-Dec-2026",
-    "time": "11:00 AM",
-    "screen": "Screen 5",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -2271,17 +2183,6 @@
     "movie": "Avengers: Doomsday (Urdu Dubbed)",
     "format": "2D",
     "date": "23-Dec-2026",
-    "time": "02:00 AM",
-    "screen": "",
-    "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Bahria Orchard",
-    "movie": "Avengers: Doomsday (Urdu Dubbed)",
-    "format": "2D",
-    "date": "23-Dec-2026",
     "time": "11:00 AM",
     "screen": "",
     "city": "Lahore",
@@ -2296,17 +2197,6 @@
     "time": "08:00 PM",
     "screen": "",
     "city": "Lahore",
-    "source": "arena"
-  },
-  {
-    "cinema": "The Arena",
-    "location": "Phase IV Bahria Town",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "23-Dec-2026",
-    "time": "02:00 AM",
-    "screen": "",
-    "city": "RWP/ISB",
     "source": "arena"
   },
   {
@@ -2399,6 +2289,50 @@
   },
   {
     "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:00 AM",
+    "screen": "SCREEN5",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:30 AM",
+    "screen": "SCREEN 2 - PLATINUM",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Jinnah Park Rawalpindi",
+    "movie": "Dune: Part Three",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "SCREEN4",
+    "city": "RWP/ISB",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:30 AM",
+    "screen": "GOLD-2",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
     "movie": "Avengers: Doomsday",
     "format": "2D",
@@ -2422,12 +2356,45 @@
   {
     "cinema": "Cinepax",
     "location": "Ocean Mall Karachi",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "24-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "GOLD-1",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
     "movie": "Dune: Part Three",
     "format": "2D",
     "date": "24-Dec-2026",
     "time": "09:15 PM",
     "screen": "PLATINUM",
     "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:45 AM",
+    "screen": "Screen 4",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "24-Dec-2026",
+    "time": "11:15 AM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
     "source": "cinepax"
   },
   {
@@ -2482,6 +2449,17 @@
     "date": "24-Dec-2026",
     "time": "10:30 PM",
     "screen": "Platinum 1",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "24-Dec-2026",
+    "time": "11:00 AM",
+    "screen": "Screen 5",
     "city": "Lahore",
     "source": "cinepax"
   },
