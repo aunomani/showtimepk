@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T23:40:02.121Z",
-  "totalShows": 760,
+  "updatedAt": "2026-12-24T07:05:02.988Z",
+  "totalShows": 999,
   "sources": {
     "cinepax": {
-      "count": 263,
+      "count": 257,
       "from": "live"
     },
     "cinestar": {
@@ -19,7 +19,7 @@
       "from": "live"
     },
     "raiha": {
-      "count": 86,
+      "count": 576,
       "from": "live"
     },
     "fallback:arena-khi": {
