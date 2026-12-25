@@ -1566,5 +1566,16 @@
       "description": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
       "releaseDate": "2027-12-15"
     }
+  },
+  "theangrybirdsmovie3": {
+    "fetchedAt": "2026-12-25T19:13:17.187Z",
+    "meta": {
+      "title": "The Angry Birds Movie 3",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+      "trailerId": "FjYzudbOzlY",
+      "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "releaseDate": "2026-12-23"
+    }
   }
 }
