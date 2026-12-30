@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T20:38:27.764Z",
-  "totalShows": 837,
+  "updatedAt": "2026-12-30T07:39:18.459Z",
+  "totalShows": 844,
   "sources": {
     "cinepax": {
-      "count": 353,
+      "count": 352,
       "from": "live"
     },
     "cinestar": {
@@ -19,7 +19,7 @@
       "from": "live"
     },
     "raiha": {
-      "count": 168,
+      "count": 184,
       "from": "live"
     }
   }

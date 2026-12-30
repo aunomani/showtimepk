@@ -1577,5 +1577,16 @@
       "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "releaseDate": "2026-12-23"
     }
+  },
+  "darenijaatthemovie": {
+    "fetchedAt": "2026-12-30T07:39:35.065Z",
+    "meta": {
+      "title": "Dar-e-Nijaat: The Movie",
+      "posterUrl": "",
+      "trailerUrl": "",
+      "trailerId": "",
+      "description": "",
+      "releaseDate": "2027-01-01"
+    }
   }
 }
