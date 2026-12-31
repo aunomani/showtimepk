@@ -93,17 +93,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "SCREEN5",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "02:15 PM",
     "screen": "SCREEN5",
     "city": "RWP/ISB",
@@ -192,17 +181,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "12:00 PM",
-    "screen": "SCREEN 1- SILVER",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "05:00 PM",
     "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
@@ -216,17 +194,6 @@
     "date": "31-Dec-2026",
     "time": "02:45 PM",
     "screen": "SCREEN 1- SILVER",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Avengers: Doomsday (Urdu Dubbed)",
-    "format": "2D",
-    "date": "31-Dec-2026",
-    "time": "12:00 PM",
-    "screen": "SCREEN4",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -260,17 +227,6 @@
     "date": "31-Dec-2026",
     "time": "08:45 PM",
     "screen": "SCREEN4",
-    "city": "RWP/ISB",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Jinnah Park Rawalpindi",
-    "movie": "Dune: Part Three",
-    "format": "2D",
-    "date": "31-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "SCREEN 2 - PLATINUM",
     "city": "RWP/ISB",
     "source": "cinepax"
   },
@@ -357,17 +313,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "GOLD-2",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "05:15 PM",
     "screen": "GOLD-2",
     "city": "Karachi",
@@ -401,17 +346,6 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "12:15 PM",
-    "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "03:15 PM",
     "screen": "PLATINUM",
     "city": "Karachi",
@@ -425,17 +359,6 @@
     "date": "31-Dec-2026",
     "time": "06:15 PM",
     "screen": "PLATINUM",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "31-Dec-2026",
-    "time": "12:00 PM",
-    "screen": "SILVER",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -469,17 +392,6 @@
     "date": "31-Dec-2026",
     "time": "11:55 PM",
     "screen": "SILVER",
-    "city": "Karachi",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Ocean Mall Karachi",
-    "movie": "Avengers: Doomsday",
-    "format": "3D",
-    "date": "31-Dec-2026",
-    "time": "11:45 AM",
-    "screen": "GOLD-1",
     "city": "Karachi",
     "source": "cinepax"
   },
@@ -588,30 +500,8 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "11:30 AM",
-    "screen": "Platinum 1",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "02:15 PM",
     "screen": "Platinum 1",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Avengers: Doomsday",
-    "format": "2D",
-    "date": "31-Dec-2026",
-    "time": "12:00 PM",
-    "screen": "Platinum 2",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -786,17 +676,6 @@
     "movie": "Jumanji: Open World",
     "format": "2D",
     "date": "31-Dec-2026",
-    "time": "11:15 AM",
-    "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Jumanji: Open World",
-    "format": "2D",
-    "date": "31-Dec-2026",
     "time": "01:45 PM",
     "screen": "Screen 4",
     "city": "Lahore",
@@ -843,17 +722,6 @@
     "date": "31-Dec-2026",
     "time": "09:45 PM",
     "screen": "Screen 4",
-    "city": "Lahore",
-    "source": "cinepax"
-  },
-  {
-    "cinema": "Cinepax",
-    "location": "Packages Mall Lahore",
-    "movie": "Jumanji: Open World (Urdu Dubbed)",
-    "format": "2D",
-    "date": "31-Dec-2026",
-    "time": "11:45 AM",
-    "screen": "Screen 5",
     "city": "Lahore",
     "source": "cinepax"
   },
@@ -3894,6 +3762,50 @@
     "source": "raiha"
   },
   {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "01-Jan-2027",
+    "time": "07:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "01-Jan-2027",
+    "time": "10:00 PM",
+    "screen": "Gold Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "01-Jan-2027",
+    "time": "07:00 PM",
+    "screen": "Red Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "01-Jan-2027",
+    "time": "10:00 PM",
+    "screen": "Red Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
     "movie": "Avengers: Doomsday (Urdu Dubbed)",
@@ -4482,7 +4394,29 @@
     "movie": "Avengers: Doomsday",
     "format": "2D",
     "date": "02-Jan-2027",
+    "time": "11:30 AM",
+    "screen": "Platinum 1",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "02-Jan-2027",
     "time": "12:45 AM",
+    "screen": "Platinum 2",
+    "city": "Lahore",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Packages Mall Lahore",
+    "movie": "Avengers: Doomsday",
+    "format": "2D",
+    "date": "02-Jan-2027",
+    "time": "12:00 PM",
     "screen": "Platinum 2",
     "city": "Lahore",
     "source": "cinepax"
@@ -5643,6 +5577,28 @@
     "source": "raiha"
   },
   {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "02-Jan-2027",
+    "time": "01:00 AM",
+    "screen": "Gold Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
+    "cinema": "Raiha CineGold",
+    "location": "Bahria Town Lahore",
+    "movie": "Dar-E-Nijaat - The Movie (Urdu Dubbed)",
+    "format": "2D",
+    "date": "02-Jan-2027",
+    "time": "01:00 AM",
+    "screen": "Red Lounge",
+    "city": "Lahore",
+    "source": "raiha"
+  },
+  {
     "cinema": "Cinepax",
     "location": "Amanah Mall Lahore",
     "movie": "Avengers: Doomsday (Urdu Dubbed)",
@@ -5826,6 +5782,17 @@
     "date": "03-Jan-2027",
     "time": "08:50 PM",
     "screen": "PLATINUM",
+    "city": "Karachi",
+    "source": "cinepax"
+  },
+  {
+    "cinema": "Cinepax",
+    "location": "Ocean Mall Karachi",
+    "movie": "Avengers: Doomsday",
+    "format": "3D",
+    "date": "03-Jan-2027",
+    "time": "12:00 PM",
+    "screen": "SILVER",
     "city": "Karachi",
     "source": "cinepax"
   },
