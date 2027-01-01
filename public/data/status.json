@@ -1,39 +1,27 @@
 {
-  "updatedAt": "2027-01-01T07:53:28.791Z",
-  "totalShows": 789,
+  "updatedAt": "2027-01-01T20:40:54.739Z",
+  "totalShows": 599,
   "sources": {
     "arena": {
       "count": 0,
       "from": "none"
     },
     "cinepax": {
-      "count": 301,
+      "count": 233,
       "from": "live"
     },
     "nueplex": {
-      "count": 191,
+      "count": 114,
       "from": "live"
     },
     "raiha": {
-      "count": 574,
+      "count": 504,
       "from": "live"
     },
     "cinestar": {
       "count": 0,
       "from": "none",
       "error": "fetch failed"
-    },
-    "fallback:cinestar-dha-raya-lhr": {
-      "count": 2,
-      "from": "previous"
-    },
-    "fallback:cinestar-township-lhr": {
-      "count": 6,
-      "from": "previous"
-    },
-    "fallback:cinestar-xinhua-lhr": {
-      "count": 2,
-      "from": "previous"
     }
   }
 }
