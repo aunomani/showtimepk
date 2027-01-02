@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T20:40:54.739Z",
-  "totalShows": 599,
+  "updatedAt": "2027-01-02T07:32:45.917Z",
+  "totalShows": 643,
   "sources": {
     "arena": {
       "count": 0,
       "from": "none"
     },
     "cinepax": {
-      "count": 233,
+      "count": 230,
       "from": "live"
     },
     "nueplex": {
-      "count": 114,
+      "count": 161,
       "from": "live"
     },
     "raiha": {
